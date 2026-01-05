@@ -13,7 +13,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -38,10 +37,8 @@ out/
 !backend/base-project/Cargo.lock
 
 # Environment variables
-.env
-.env.local
-.env.production
 
 # Test scripts
 test-*.js
 backend/test-*.js
+config.bat
