@@ -4,8 +4,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "node src/server.js",
-    "start": "node src/server.js",
+    "dev": "node init && node src/server.js",
+    "start": "node init && node src/server.js",
     "test": "bash scripts/test-wsl-endpoints.sh"
   },
   "dependencies": {
